@@ -4,7 +4,7 @@
 
 Name:           %{?scl_prefix}%{pkg_name}
 Version:        1.3.3
-Release:        4.7%{?dist}
+Release:        4.10%{?dist}
 Summary:        A JSON StAX implementation
 License:        ASL 2.0
 URL:            http://jettison.codehaus.org/
@@ -20,8 +20,8 @@ Patch0: %{pkg_name}-update-woodstox-version.patch
 %if 0%{?rhel} <= 5
 %else
 %endif
-BuildRequires:     %{?scl_prefix}javapackages-tools
-BuildRequires:     %{?scl_prefix}maven-local
+BuildRequires:     %{?scl_prefix_java_common}javapackages-tools
+BuildRequires:     %{?scl_prefix_java_common}maven-local
 BuildRequires:     %{?scl_prefix}maven-compiler-plugin
 BuildRequires:     %{?scl_prefix}maven-install-plugin
 BuildRequires:     %{?scl_prefix}maven-jar-plugin
@@ -82,6 +82,15 @@ set -e -x
 
 
 %changelog
+* Tue Jan 13 2015 Michael Simacek <msimacek@redhat.com> - 1.3.3-4.10
+- Mass rebuild 2015-01-13
+
+* Mon Jan 12 2015 Michael Simacek <msimacek@redhat.com> - 1.3.3-4.9
+- Rebuild to regenerate requires from java-common
+
+* Tue Jan 06 2015 Michael Simacek <msimacek@redhat.com> - 1.3.3-4.8
+- Mass rebuild 2015-01-06
+
 * Mon May 26 2014 Mikolaj Izdebski <mizdebsk@redhat.com> - 1.3.3-4.7
 - Mass rebuild 2014-05-26
 
